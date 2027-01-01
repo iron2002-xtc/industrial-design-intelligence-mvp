@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "2027-01-01 工业设计求职与设计热点日报",
+    "summary": "今日优先看 DJI 大疆 岗位与 3C产品 设计热点。",
+    "newsCount": 1,
+    "jobsCount": 24,
+    "trendsCount": 1,
+    "highMatchJobsCount": 0
+  },
+  {
     "date": "2026-12-31",
     "title": "2026-12-31 工业设计求职与设计热点日报",
     "summary": "今日优先看 DJI 大疆 岗位与 设计奖项 设计热点。",
@@ -114,15 +123,6 @@
     "newsCount": 0,
     "jobsCount": 24,
     "trendsCount": 0,
-    "highMatchJobsCount": 0
-  },
-  {
-    "date": "2026-12-18",
-    "title": "2026-12-18 工业设计求职与设计热点日报",
-    "summary": "今日优先看 DJI 大疆 岗位与 设计奖项 设计热点。",
-    "newsCount": 1,
-    "jobsCount": 24,
-    "trendsCount": 1,
     "highMatchJobsCount": 0
   }
 ]
